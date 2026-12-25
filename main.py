@@ -24,9 +24,9 @@ def main() -> None:
     try:
         output_dir.mkdir(parents=True, exist_ok=True)
         destination = output_dir / "entry.txt"
-        destination.write_text(ENTRY + "\n", encoding="utf-8")
+        destination.write_text(ENTRY + "\n", encoding="utf-8", newline="\n")
     except OSError:
-        Path("entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
+        Path("entry.txt").write_text(ENTRY + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
