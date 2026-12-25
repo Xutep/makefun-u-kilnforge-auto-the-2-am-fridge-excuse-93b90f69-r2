@@ -7,7 +7,17 @@ from pathlib import Path
 ENTRY = "I hid your snacks from 2 AM you; then 2 AM me ate them."
 
 
+def validate_entry(entry: str = ENTRY) -> None:
+    if not 1 <= len(entry) <= 100:
+        raise ValueError("Entry must be 1 to 100 characters.")
+    if len(entry.split()) > 15:
+        raise ValueError("Entry must contain at most 15 words.")
+    if "\n" in entry or "\r" in entry:
+        raise ValueError("Entry must be a single line.")
+
+
 def main() -> None:
+    validate_entry()
     output_dir = Path("/output")
     try:
         output_dir.mkdir(parents=True, exist_ok=True)
