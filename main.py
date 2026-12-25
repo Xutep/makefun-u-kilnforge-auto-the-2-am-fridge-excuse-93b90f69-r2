@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the fridge's guilty 2 AM snack excuse to the competition entry file."""
+"""Write the fridge's 2 AM snack excuse after validating the 15-word and 100-character gate."""
 
 from pathlib import Path
 
