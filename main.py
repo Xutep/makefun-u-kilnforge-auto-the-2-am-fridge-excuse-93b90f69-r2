@@ -4,6 +4,8 @@
 from pathlib import Path
 
 
+# Mirroring 2 AM you with 2 AM me makes the fridge confess
+# it hid the snacks and then ate them itself.
 ENTRY = "I hid your snacks from 2 AM you; then 2 AM me ate them."
 
 
